@@ -1,0 +1,41 @@
+@import "tailwindcss";
+
+:root {
+  --ink: #24055c;
+  --hoodie: #0049cf;
+  --hoodie-lt: #3f83f5;
+  --cyan: #49cbe8;
+}
+
+body {
+  font-family: 'Fira Sans', system-ui, -apple-system, sans-serif;
+  background-color: #0e0a1a;
+  color: #f3effc;
+}
+
+.font-mono-code {
+  font-family: 'JetBrains Mono', ui-monospace, SFMono-Regular, monospace;
+}
+
+/* Custom sleek scrollbars */
+::-webkit-scrollbar {
+  width: 8px;
+  height: 8px;
+}
+::-webkit-scrollbar-track {
+  background: rgba(255, 255, 255, 0.03);
+}
+::-webkit-scrollbar-thumb {
+  background: rgba(139, 118, 198, 0.35);
+  border-radius: 999px;
+}
+::-webkit-scrollbar-thumb:hover {
+  background: rgba(73, 203, 232, 0.55);
+}
+
+/* Subtle checkerboard for character preview canvas */
+.cast-stage {
+  background-image:
+    radial-gradient(circle at 50% 38%, rgba(73, 203, 232, 0.14), transparent 62%),
+    linear-gradient(180deg, #faf7ff 0%, #ede6fa 100%);
+}

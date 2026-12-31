@@ -1,0 +1,15 @@
+{
+  "duration": 20.0,
+  "phrases": [
+    { "id": "a1", "ro": "The whole school thinks you're weird.", "start": 0.12, "end": 2.42 },
+    { "id": "b1", "ro": "But you can hear the voice in everyone's mind.", "start": 2.72, "end": 5.6 },
+    { "id": "c1", "ro": "This is Marcus.", "start": 5.96, "end": 6.9 },
+    { "id": "c2", "ro": "Soccer captain.", "start": 7.04, "end": 8.12 },
+    { "id": "c3", "ro": "Everyone is afraid of him.", "start": 8.28, "end": 9.64 },
+    { "id": "d1", "ro": "He blocks your path.", "start": 9.96, "end": 11.78 },
+    { "id": "d2", "ro": "And then...", "start": 12.0, "end": 12.82 },
+    { "id": "e1", "ro": "\"Please... someone eat lunch with me.\"", "start": 13.37, "end": 15.61 },
+    { "id": "f1", "ro": "You just say one thing:", "start": 16.03, "end": 17.59 },
+    { "id": "f2", "ro": "\"Come on, let's eat together.\"", "start": 17.75, "end": 19.13 }
+  ]
+}

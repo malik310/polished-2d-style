@@ -1,0 +1,10 @@
+{
+  "title": "Starter Template",
+  "duration": 4.0,
+  "lead": 0.1,
+  "tail": 0.4,
+  "phrases": [
+    { "id": "a", "ro": "Today feels different.", "start": 0.0, "end": 1.9 },
+    { "id": "b", "ro": "You smile for the very first time.", "start": 2.0, "end": 3.9 }
+  ]
+}

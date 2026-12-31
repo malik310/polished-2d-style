@@ -1,0 +1,723 @@
+[
+  {
+    "name": "031-glass-break",
+    "category": "Hits and breaks",
+    "length": 0.24,
+    "hitAt": 0,
+    "pack": "media-cut-workbench-sounds-sfx"
+  },
+  {
+    "name": "081-camera-shutter",
+    "category": "Other",
+    "length": 0.11,
+    "hitAt": 0,
+    "pack": "media-cut-workbench-sounds-sfx"
+  },
+  {
+    "name": "129-power-down",
+    "category": "Doors, bells, home",
+    "length": 0.65,
+    "hitAt": 0.01,
+    "pack": "media-cut-workbench-sounds-sfx"
+  },
+  {
+    "name": "151-door-close",
+    "category": "Doors, bells, home",
+    "length": 0.61,
+    "hitAt": 0.02,
+    "pack": "media-cut-workbench-sounds-sfx"
+  },
+  {
+    "name": "158-knock",
+    "category": "Doors, bells, home",
+    "length": 0.33,
+    "hitAt": 0,
+    "pack": "media-cut-workbench-sounds-sfx"
+  },
+  {
+    "name": "160-water-pour",
+    "category": "Kitchen and food",
+    "length": 0.59,
+    "hitAt": 0,
+    "pack": "media-cut-workbench-sounds-sfx"
+  },
+  {
+    "name": "162-water-pour",
+    "category": "Kitchen and food",
+    "length": 0.67,
+    "hitAt": 0,
+    "pack": "media-cut-workbench-sounds-sfx"
+  },
+  {
+    "name": "163-paper-tear",
+    "category": "Paper, writing, class",
+    "length": 1.99,
+    "hitAt": 0,
+    "pack": "media-cut-workbench-sounds-sfx"
+  },
+  {
+    "name": "165-pencil-write",
+    "category": "Paper, writing, class",
+    "length": 8,
+    "hitAt": 0.44,
+    "pack": "media-cut-workbench-sounds-sfx"
+  },
+  {
+    "name": "166-pencil-write",
+    "category": "Paper, writing, class",
+    "length": 8,
+    "hitAt": 0.01,
+    "pack": "media-cut-workbench-sounds-sfx"
+  },
+  {
+    "name": "167-pencil-write",
+    "category": "Paper, writing, class",
+    "length": 0.86,
+    "hitAt": 0.02,
+    "pack": "media-cut-workbench-sounds-sfx"
+  },
+  {
+    "name": "169-zipper",
+    "category": "Paper, writing, class",
+    "length": 0.61,
+    "hitAt": 0.02,
+    "pack": "media-cut-workbench-sounds-sfx"
+  },
+  {
+    "name": "173-keys",
+    "category": "Doors, bells, home",
+    "length": 0.41,
+    "hitAt": 0.08,
+    "pack": "media-cut-workbench-sounds-sfx"
+  },
+  {
+    "name": "alarm-1",
+    "category": "Doors, bells, home",
+    "length": 0.67,
+    "hitAt": 0.01,
+    "pack": "game-sound-effects"
+  },
+  {
+    "name": "applause-1",
+    "category": "People and body",
+    "length": 8,
+    "hitAt": 0.72,
+    "pack": "game-sound-effects"
+  },
+  {
+    "name": "bell-3",
+    "category": "Doors, bells, home",
+    "length": 0.95,
+    "hitAt": 0,
+    "pack": "game-sound-effects"
+  },
+  {
+    "name": "bicycle_bell-1",
+    "category": "Doors, bells, home",
+    "length": 1.2,
+    "hitAt": 0,
+    "pack": "game-sound-effects"
+  },
+  {
+    "name": "bird-1",
+    "category": "Weather, street, animals, fire",
+    "length": 5,
+    "hitAt": 0.09,
+    "pack": "game-sound-effects"
+  },
+  {
+    "name": "bookClose",
+    "category": "Paper, writing, class",
+    "length": 0.18,
+    "hitAt": 0.02,
+    "pack": "game-sound-effects"
+  },
+  {
+    "name": "bookOpen",
+    "category": "Paper, writing, class",
+    "length": 0.15,
+    "hitAt": 0.04,
+    "pack": "game-sound-effects"
+  },
+  {
+    "name": "boom-hit-medium",
+    "category": "Hits and breaks",
+    "length": 1.29,
+    "hitAt": 0,
+    "pack": "sfx-brain-kit"
+  },
+  {
+    "name": "boom-hit-strong",
+    "category": "Hits and breaks",
+    "length": 1.68,
+    "hitAt": 0,
+    "pack": "sfx-brain-kit"
+  },
+  {
+    "name": "breath-3",
+    "category": "Kitchen and food",
+    "length": 3.17,
+    "hitAt": 0.18,
+    "pack": "game-sound-effects"
+  },
+  {
+    "name": "campfire-2",
+    "category": "Weather, street, animals, fire",
+    "length": 3.59,
+    "hitAt": 0.03,
+    "pack": "game-sound-effects"
+  },
+  {
+    "name": "campfire-3",
+    "category": "Weather, street, animals, fire",
+    "length": 2.87,
+    "hitAt": 0.1,
+    "pack": "game-sound-effects"
+  },
+  {
+    "name": "car_horn-1",
+    "category": "Weather, street, animals, fire",
+    "length": 0.45,
+    "hitAt": 0.03,
+    "pack": "game-sound-effects"
+  },
+  {
+    "name": "car_start-1",
+    "category": "Weather, street, animals, fire",
+    "length": 2.93,
+    "hitAt": 0.05,
+    "pack": "game-sound-effects"
+  },
+  {
+    "name": "chop_food-1",
+    "category": "Kitchen and food",
+    "length": 0.18,
+    "hitAt": 0.02,
+    "pack": "game-sound-effects"
+  },
+  {
+    "name": "clang-4",
+    "category": "Hits and breaks",
+    "length": 0.22,
+    "hitAt": 0.02,
+    "pack": "game-sound-effects"
+  },
+  {
+    "name": "click-mouse-medium",
+    "category": "Other",
+    "length": 0.09,
+    "hitAt": 0,
+    "pack": "sfx-brain-kit"
+  },
+  {
+    "name": "clock_tick-3",
+    "category": "Doors, bells, home",
+    "length": 0.17,
+    "hitAt": 0.02,
+    "pack": "game-sound-effects"
+  },
+  {
+    "name": "clothBelt2",
+    "category": "Paper, writing, class",
+    "length": 0.7,
+    "hitAt": 0.01,
+    "pack": "game-sound-effects"
+  },
+  {
+    "name": "creak2",
+    "category": "Doors, bells, home",
+    "length": 0.82,
+    "hitAt": 0.03,
+    "pack": "game-sound-effects"
+  },
+  {
+    "name": "crickets-1",
+    "category": "Weather, street, animals, fire",
+    "length": 8,
+    "hitAt": 0.81,
+    "pack": "game-sound-effects"
+  },
+  {
+    "name": "crickets-2",
+    "category": "Weather, street, animals, fire",
+    "length": 8,
+    "hitAt": 0.02,
+    "pack": "game-sound-effects"
+  },
+  {
+    "name": "crowd-1",
+    "category": "People and body",
+    "length": 8,
+    "hitAt": 0.21,
+    "pack": "game-sound-effects"
+  },
+  {
+    "name": "dishes-2",
+    "category": "Kitchen and food",
+    "length": 0.39,
+    "hitAt": 0.05,
+    "pack": "game-sound-effects"
+  },
+  {
+    "name": "dishes-4",
+    "category": "Kitchen and food",
+    "length": 0.55,
+    "hitAt": 0.02,
+    "pack": "game-sound-effects"
+  },
+  {
+    "name": "dog-1",
+    "category": "Weather, street, animals, fire",
+    "length": 0.28,
+    "hitAt": 0.05,
+    "pack": "game-sound-effects"
+  },
+  {
+    "name": "doorOpen_2",
+    "category": "Doors, bells, home",
+    "length": 1.38,
+    "hitAt": 0.14,
+    "pack": "game-sound-effects"
+  },
+  {
+    "name": "doorbell-1",
+    "category": "Doors, bells, home",
+    "length": 0.83,
+    "hitAt": 0,
+    "pack": "game-sound-effects"
+  },
+  {
+    "name": "drink-3",
+    "category": "Kitchen and food",
+    "length": 0.51,
+    "hitAt": 0.26,
+    "pack": "game-sound-effects"
+  },
+  {
+    "name": "drink-4",
+    "category": "Kitchen and food",
+    "length": 0.39,
+    "hitAt": 0.07,
+    "pack": "game-sound-effects"
+  },
+  {
+    "name": "eat-4",
+    "category": "Kitchen and food",
+    "length": 0.7,
+    "hitAt": 0.1,
+    "pack": "game-sound-effects"
+  },
+  {
+    "name": "electric-1",
+    "category": "Weather, street, animals, fire",
+    "length": 5,
+    "hitAt": 0.03,
+    "pack": "game-sound-effects"
+  },
+  {
+    "name": "foley-fabric-touch",
+    "category": "People and body",
+    "length": 0.27,
+    "hitAt": 0.01,
+    "pack": "sfx-brain-kit"
+  },
+  {
+    "name": "footstep_carpet_000",
+    "category": "Steps",
+    "length": 0.17,
+    "hitAt": 0,
+    "pack": "game-sound-effects"
+  },
+  {
+    "name": "footstep_carpet_001",
+    "category": "Steps",
+    "length": 0.14,
+    "hitAt": 0,
+    "pack": "game-sound-effects"
+  },
+  {
+    "name": "footstep_carpet_002",
+    "category": "Steps",
+    "length": 0.14,
+    "hitAt": 0,
+    "pack": "game-sound-effects"
+  },
+  {
+    "name": "footstep_concrete_000",
+    "category": "Steps",
+    "length": 0.1,
+    "hitAt": 0,
+    "pack": "game-sound-effects"
+  },
+  {
+    "name": "footstep_concrete_001",
+    "category": "Steps",
+    "length": 0.11,
+    "hitAt": 0,
+    "pack": "game-sound-effects"
+  },
+  {
+    "name": "footstep_concrete_002",
+    "category": "Steps",
+    "length": 0.11,
+    "hitAt": 0,
+    "pack": "game-sound-effects"
+  },
+  {
+    "name": "footstep_concrete_003",
+    "category": "Steps",
+    "length": 0.11,
+    "hitAt": 0,
+    "pack": "game-sound-effects"
+  },
+  {
+    "name": "footstep_concrete_004",
+    "category": "Steps",
+    "length": 0.11,
+    "hitAt": 0,
+    "pack": "game-sound-effects"
+  },
+  {
+    "name": "footstep_grass_000",
+    "category": "Steps",
+    "length": 0.77,
+    "hitAt": 0,
+    "pack": "game-sound-effects"
+  },
+  {
+    "name": "footstep_grass_001",
+    "category": "Steps",
+    "length": 0.67,
+    "hitAt": 0,
+    "pack": "game-sound-effects"
+  },
+  {
+    "name": "footstep_grass_002",
+    "category": "Steps",
+    "length": 0.69,
+    "hitAt": 0,
+    "pack": "game-sound-effects"
+  },
+  {
+    "name": "footstep_wood_000",
+    "category": "Steps",
+    "length": 0.27,
+    "hitAt": 0,
+    "pack": "game-sound-effects"
+  },
+  {
+    "name": "footstep_wood_001",
+    "category": "Steps",
+    "length": 0.25,
+    "hitAt": 0,
+    "pack": "game-sound-effects"
+  },
+  {
+    "name": "footstep_wood_002",
+    "category": "Steps",
+    "length": 0.25,
+    "hitAt": 0,
+    "pack": "game-sound-effects"
+  },
+  {
+    "name": "footstep_wood_003",
+    "category": "Steps",
+    "length": 0.25,
+    "hitAt": 0,
+    "pack": "game-sound-effects"
+  },
+  {
+    "name": "footstep_wood_004",
+    "category": "Steps",
+    "length": 0.25,
+    "hitAt": 0,
+    "pack": "game-sound-effects"
+  },
+  {
+    "name": "frying_sizzle-2",
+    "category": "Kitchen and food",
+    "length": 8,
+    "hitAt": 0.03,
+    "pack": "game-sound-effects"
+  },
+  {
+    "name": "gasp-1",
+    "category": "People and body",
+    "length": 0.65,
+    "hitAt": 0.09,
+    "pack": "game-sound-effects"
+  },
+  {
+    "name": "glass_001",
+    "category": "Kitchen and food",
+    "length": 0.28,
+    "hitAt": 0,
+    "pack": "game-sound-effects"
+  },
+  {
+    "name": "handleCoins",
+    "category": "Other",
+    "length": 0.8,
+    "hitAt": 0.1,
+    "pack": "game-sound-effects"
+  },
+  {
+    "name": "heartbeat-1",
+    "category": "Kitchen and food",
+    "length": 0.97,
+    "hitAt": 0,
+    "pack": "game-sound-effects"
+  },
+  {
+    "name": "heartbeat-2",
+    "category": "Kitchen and food",
+    "length": 1.42,
+    "hitAt": 0,
+    "pack": "game-sound-effects"
+  },
+  {
+    "name": "hiss-1",
+    "category": "Kitchen and food",
+    "length": 0.85,
+    "hitAt": 0.01,
+    "pack": "game-sound-effects"
+  },
+  {
+    "name": "ice-2",
+    "category": "Hits and breaks",
+    "length": 1.7,
+    "hitAt": 0.42,
+    "pack": "game-sound-effects"
+  },
+  {
+    "name": "impactMetal_light_000",
+    "category": "Hits and breaks",
+    "length": 0.37,
+    "hitAt": 0,
+    "pack": "game-sound-effects"
+  },
+  {
+    "name": "impactMetal_light_003",
+    "category": "Hits and breaks",
+    "length": 0.48,
+    "hitAt": 0,
+    "pack": "game-sound-effects"
+  },
+  {
+    "name": "impactMining_002",
+    "category": "Hits and breaks",
+    "length": 0.8,
+    "hitAt": 0,
+    "pack": "game-sound-effects"
+  },
+  {
+    "name": "impactPlank_medium_004",
+    "category": "Hits and breaks",
+    "length": 0.78,
+    "hitAt": 0,
+    "pack": "game-sound-effects"
+  },
+  {
+    "name": "impactSoft_heavy_000",
+    "category": "Hits and breaks",
+    "length": 0.53,
+    "hitAt": 0,
+    "pack": "game-sound-effects"
+  },
+  {
+    "name": "impactWood_heavy_000",
+    "category": "Paper, writing, class",
+    "length": 0.31,
+    "hitAt": 0,
+    "pack": "game-sound-effects"
+  },
+  {
+    "name": "impactWood_light_000",
+    "category": "Paper, writing, class",
+    "length": 0.26,
+    "hitAt": 0,
+    "pack": "game-sound-effects"
+  },
+  {
+    "name": "impactWood_light_001",
+    "category": "Paper, writing, class",
+    "length": 0.26,
+    "hitAt": 0,
+    "pack": "game-sound-effects"
+  },
+  {
+    "name": "impactWood_light_002",
+    "category": "Paper, writing, class",
+    "length": 0.26,
+    "hitAt": 0,
+    "pack": "game-sound-effects"
+  },
+  {
+    "name": "impactWood_light_003",
+    "category": "Paper, writing, class",
+    "length": 0.26,
+    "hitAt": 0,
+    "pack": "game-sound-effects"
+  },
+  {
+    "name": "impactWood_light_004",
+    "category": "Paper, writing, class",
+    "length": 0.26,
+    "hitAt": 0,
+    "pack": "game-sound-effects"
+  },
+  {
+    "name": "laugh-2",
+    "category": "People and body",
+    "length": 2.18,
+    "hitAt": 0.05,
+    "pack": "game-sound-effects"
+  },
+  {
+    "name": "mechanical-switch-heavy",
+    "category": "Doors, bells, home",
+    "length": 0.1,
+    "hitAt": 0.01,
+    "pack": "sfx-brain-kit"
+  },
+  {
+    "name": "paper-1",
+    "category": "Paper, writing, class",
+    "length": 0.48,
+    "hitAt": 0.03,
+    "pack": "game-sound-effects"
+  },
+  {
+    "name": "paper-2",
+    "category": "Paper, writing, class",
+    "length": 0.5,
+    "hitAt": 0.29,
+    "pack": "game-sound-effects"
+  },
+  {
+    "name": "paper-4",
+    "category": "Paper, writing, class",
+    "length": 0.42,
+    "hitAt": 0.07,
+    "pack": "game-sound-effects"
+  },
+  {
+    "name": "phone-ring-modern",
+    "category": "Doors, bells, home",
+    "length": 2.08,
+    "hitAt": 0,
+    "pack": "sfx-brain-kit"
+  },
+  {
+    "name": "phone-vibrate-table",
+    "category": "Doors, bells, home",
+    "length": 1.12,
+    "hitAt": 0.01,
+    "pack": "sfx-brain-kit"
+  },
+  {
+    "name": "porcelain-1",
+    "category": "Kitchen and food",
+    "length": 0.19,
+    "hitAt": 0,
+    "pack": "game-sound-effects"
+  },
+  {
+    "name": "porcelain-3",
+    "category": "Kitchen and food",
+    "length": 0.74,
+    "hitAt": 0.12,
+    "pack": "game-sound-effects"
+  },
+  {
+    "name": "props-drip",
+    "category": "Kitchen and food",
+    "length": 1.42,
+    "hitAt": 0,
+    "pack": "sfx-brain-kit"
+  },
+  {
+    "name": "props-page-turn",
+    "category": "Paper, writing, class",
+    "length": 0.54,
+    "hitAt": 0.01,
+    "pack": "sfx-brain-kit"
+  },
+  {
+    "name": "props-splash",
+    "category": "Kitchen and food",
+    "length": 0.67,
+    "hitAt": 0,
+    "pack": "sfx-brain-kit"
+  },
+  {
+    "name": "rain-1",
+    "category": "Weather, street, animals, fire",
+    "length": 8,
+    "hitAt": 0.01,
+    "pack": "game-sound-effects"
+  },
+  {
+    "name": "roar-2",
+    "category": "Weather, street, animals, fire",
+    "length": 2.77,
+    "hitAt": 0.01,
+    "pack": "game-sound-effects"
+  },
+  {
+    "name": "snore-2",
+    "category": "People and body",
+    "length": 5,
+    "hitAt": 0.45,
+    "pack": "game-sound-effects"
+  },
+  {
+    "name": "thunder-1",
+    "category": "Weather, street, animals, fire",
+    "length": 4.07,
+    "hitAt": 0.65,
+    "pack": "game-sound-effects"
+  },
+  {
+    "name": "time-alarm",
+    "category": "Doors, bells, home",
+    "length": 2.31,
+    "hitAt": 0,
+    "pack": "sfx-brain-kit"
+  },
+  {
+    "name": "traffic-3",
+    "category": "Weather, street, animals, fire",
+    "length": 8,
+    "hitAt": 0,
+    "pack": "game-sound-effects"
+  },
+  {
+    "name": "typing-1",
+    "category": "Paper, writing, class",
+    "length": 4.94,
+    "hitAt": 0.03,
+    "pack": "game-sound-effects"
+  },
+  {
+    "name": "whoosh-medium-soft",
+    "category": "Other",
+    "length": 0.54,
+    "hitAt": 0.14,
+    "pack": "sfx-brain-kit"
+  },
+  {
+    "name": "wind-4",
+    "category": "Weather, street, animals, fire",
+    "length": 8,
+    "hitAt": 0.03,
+    "pack": "game-sound-effects"
+  },
+  {
+    "name": "writing-chalk-write",
+    "category": "Paper, writing, class",
+    "length": 1.37,
+    "hitAt": 0,
+    "pack": "sfx-brain-kit"
+  }
+]

@@ -1,0 +1,2265 @@
+{
+  "language": "english",
+  "cues": [
+    {
+      "start": 0.08,
+      "end": 2.6,
+      "text": "You are 16 years old and you are sure your",
+      "words": [
+        {
+          "word": "You",
+          "start": 0.08,
+          "end": 0.18
+        },
+        {
+          "word": "are",
+          "start": 0.18,
+          "end": 0.6
+        },
+        {
+          "word": "16",
+          "start": 0.6,
+          "end": 0.9
+        },
+        {
+          "word": "years",
+          "start": 0.9,
+          "end": 1.18
+        },
+        {
+          "word": "old",
+          "start": 1.18,
+          "end": 1.36
+        },
+        {
+          "word": "and",
+          "start": 1.36,
+          "end": 1.52
+        },
+        {
+          "word": "you",
+          "start": 1.52,
+          "end": 1.62
+        },
+        {
+          "word": "are",
+          "start": 1.62,
+          "end": 2.06
+        },
+        {
+          "word": "sure",
+          "start": 2.06,
+          "end": 2.32
+        },
+        {
+          "word": "your",
+          "start": 2.32,
+          "end": 2.6
+        }
+      ]
+    },
+    {
+      "start": 2.6,
+      "end": 4.6,
+      "text": "mom is the strangest person alive.",
+      "words": [
+        {
+          "word": "mom",
+          "start": 2.6,
+          "end": 2.78
+        },
+        {
+          "word": "is",
+          "start": 2.78,
+          "end": 2.92
+        },
+        {
+          "word": "the",
+          "start": 2.92,
+          "end": 3.3
+        },
+        {
+          "word": "strangest",
+          "start": 3.3,
+          "end": 3.74
+        },
+        {
+          "word": "person",
+          "start": 3.74,
+          "end": 4.08
+        },
+        {
+          "word": "alive.",
+          "start": 4.08,
+          "end": 4.6
+        }
+      ]
+    },
+    {
+      "start": 4.8,
+      "end": 6.96,
+      "text": "Other moms say, wash your hands.",
+      "words": [
+        {
+          "word": "Other",
+          "start": 4.8,
+          "end": 5
+        },
+        {
+          "word": "moms",
+          "start": 5,
+          "end": 5.32
+        },
+        {
+          "word": "say,",
+          "start": 5.32,
+          "end": 5.7
+        },
+        {
+          "word": "wash",
+          "start": 5.92,
+          "end": 6.16
+        },
+        {
+          "word": "your",
+          "start": 6.16,
+          "end": 6.5
+        },
+        {
+          "word": "hands.",
+          "start": 6.5,
+          "end": 6.96
+        }
+      ]
+    },
+    {
+      "start": 7.12,
+      "end": 9.14,
+      "text": "Other moms say, be home on time.",
+      "words": [
+        {
+          "word": "Other",
+          "start": 7.12,
+          "end": 7.3
+        },
+        {
+          "word": "moms",
+          "start": 7.3,
+          "end": 7.52
+        },
+        {
+          "word": "say,",
+          "start": 7.52,
+          "end": 7.82
+        },
+        {
+          "word": "be",
+          "start": 7.9,
+          "end": 8.22
+        },
+        {
+          "word": "home",
+          "start": 8.22,
+          "end": 8.38
+        },
+        {
+          "word": "on",
+          "start": 8.38,
+          "end": 8.68
+        },
+        {
+          "word": "time.",
+          "start": 8.68,
+          "end": 9.14
+        }
+      ]
+    },
+    {
+      "start": 9.32,
+      "end": 11,
+      "text": "Your mom has rules.",
+      "words": [
+        {
+          "word": "Your",
+          "start": 9.32,
+          "end": 9.58
+        },
+        {
+          "word": "mom",
+          "start": 9.58,
+          "end": 9.9
+        },
+        {
+          "word": "has",
+          "start": 9.9,
+          "end": 10.4
+        },
+        {
+          "word": "rules.",
+          "start": 10.4,
+          "end": 11
+        }
+      ]
+    },
+    {
+      "start": 11.16,
+      "end": 13.572,
+      "text": "Rule one, never open the door after nine.",
+      "words": [
+        {
+          "word": "Rule",
+          "start": 11.16,
+          "end": 11.44
+        },
+        {
+          "word": "one,",
+          "start": 11.44,
+          "end": 11.74
+        },
+        {
+          "word": "never",
+          "start": 12.14,
+          "end": 12.46
+        },
+        {
+          "word": "open",
+          "start": 12.46,
+          "end": 12.56
+        },
+        {
+          "word": "the",
+          "start": 12.56,
+          "end": 12.7
+        },
+        {
+          "word": "door",
+          "start": 12.7,
+          "end": 12.94
+        },
+        {
+          "word": "after",
+          "start": 12.94,
+          "end": 13.16
+        },
+        {
+          "word": "nine.",
+          "start": 13.16,
+          "end": 13.54
+        }
+      ]
+    },
+    {
+      "start": 13.7,
+      "end": 15.34,
+      "text": "Rule two, if someone calls you from",
+      "words": [
+        {
+          "word": "Rule",
+          "start": 13.7,
+          "end": 14
+        },
+        {
+          "word": "two,",
+          "start": 14,
+          "end": 14.24
+        },
+        {
+          "word": "if",
+          "start": 14.28,
+          "end": 14.52
+        },
+        {
+          "word": "someone",
+          "start": 14.52,
+          "end": 14.84
+        },
+        {
+          "word": "calls",
+          "start": 14.84,
+          "end": 14.98
+        },
+        {
+          "word": "you",
+          "start": 14.98,
+          "end": 15.12
+        },
+        {
+          "word": "from",
+          "start": 15.12,
+          "end": 15.34
+        }
+      ]
+    },
+    {
+      "start": 15.34,
+      "end": 16.7,
+      "text": "another room, do not answer",
+      "words": [
+        {
+          "word": "another",
+          "start": 15.34,
+          "end": 15.6
+        },
+        {
+          "word": "room,",
+          "start": 15.6,
+          "end": 15.84
+        },
+        {
+          "word": "do",
+          "start": 15.9,
+          "end": 16.06
+        },
+        {
+          "word": "not",
+          "start": 16.06,
+          "end": 16.44
+        },
+        {
+          "word": "answer",
+          "start": 16.44,
+          "end": 16.7
+        }
+      ]
+    },
+    {
+      "start": 16.7,
+      "end": 18.053,
+      "text": "until you can see them.",
+      "words": [
+        {
+          "word": "until",
+          "start": 16.7,
+          "end": 16.92
+        },
+        {
+          "word": "you",
+          "start": 16.92,
+          "end": 17.1
+        },
+        {
+          "word": "can",
+          "start": 17.1,
+          "end": 17.38
+        },
+        {
+          "word": "see",
+          "start": 17.38,
+          "end": 17.54
+        },
+        {
+          "word": "them.",
+          "start": 17.54,
+          "end": 17.88
+        }
+      ]
+    },
+    {
+      "start": 18.06,
+      "end": 20.32,
+      "text": "Rule three, before you let anyone close,",
+      "words": [
+        {
+          "word": "Rule",
+          "start": 18.06,
+          "end": 18.36
+        },
+        {
+          "word": "three,",
+          "start": 18.36,
+          "end": 18.54
+        },
+        {
+          "word": "before",
+          "start": 18.78,
+          "end": 18.96
+        },
+        {
+          "word": "you",
+          "start": 18.96,
+          "end": 19.12
+        },
+        {
+          "word": "let",
+          "start": 19.12,
+          "end": 19.48
+        },
+        {
+          "word": "anyone",
+          "start": 19.48,
+          "end": 19.82
+        },
+        {
+          "word": "close,",
+          "start": 19.82,
+          "end": 20.14
+        }
+      ]
+    },
+    {
+      "start": 20.32,
+      "end": 21.66,
+      "text": "look for their shadow.",
+      "words": [
+        {
+          "word": "look",
+          "start": 20.32,
+          "end": 20.6
+        },
+        {
+          "word": "for",
+          "start": 20.6,
+          "end": 20.78
+        },
+        {
+          "word": "their",
+          "start": 20.78,
+          "end": 21.18
+        },
+        {
+          "word": "shadow.",
+          "start": 21.18,
+          "end": 21.66
+        }
+      ]
+    },
+    {
+      "start": 21.86,
+      "end": 23.84,
+      "text": "Rule four, every night before you sleep,",
+      "words": [
+        {
+          "word": "Rule",
+          "start": 21.86,
+          "end": 22.14
+        },
+        {
+          "word": "four,",
+          "start": 22.14,
+          "end": 22.44
+        },
+        {
+          "word": "every",
+          "start": 22.64,
+          "end": 22.82
+        },
+        {
+          "word": "night",
+          "start": 22.82,
+          "end": 23.08
+        },
+        {
+          "word": "before",
+          "start": 23.08,
+          "end": 23.22
+        },
+        {
+          "word": "you",
+          "start": 23.22,
+          "end": 23.48
+        },
+        {
+          "word": "sleep,",
+          "start": 23.48,
+          "end": 23.72
+        }
+      ]
+    },
+    {
+      "start": 23.84,
+      "end": 25.2,
+      "text": "tell her one thing that happened to you",
+      "words": [
+        {
+          "word": "tell",
+          "start": 23.84,
+          "end": 24
+        },
+        {
+          "word": "her",
+          "start": 24,
+          "end": 24.3
+        },
+        {
+          "word": "one",
+          "start": 24.3,
+          "end": 24.5
+        },
+        {
+          "word": "thing",
+          "start": 24.5,
+          "end": 24.64
+        },
+        {
+          "word": "that",
+          "start": 24.64,
+          "end": 24.88
+        },
+        {
+          "word": "happened",
+          "start": 24.88,
+          "end": 25.02
+        },
+        {
+          "word": "to",
+          "start": 25.02,
+          "end": 25.08
+        },
+        {
+          "word": "you",
+          "start": 25.08,
+          "end": 25.2
+        }
+      ]
+    },
+    {
+      "start": 25.2,
+      "end": 27.36,
+      "text": "that day, something nobody else saw.",
+      "words": [
+        {
+          "word": "that",
+          "start": 25.2,
+          "end": 25.44
+        },
+        {
+          "word": "day,",
+          "start": 25.44,
+          "end": 25.54
+        },
+        {
+          "word": "something",
+          "start": 25.72,
+          "end": 26.22
+        },
+        {
+          "word": "nobody",
+          "start": 26.22,
+          "end": 26.44
+        },
+        {
+          "word": "else",
+          "start": 26.44,
+          "end": 26.76
+        },
+        {
+          "word": "saw.",
+          "start": 26.76,
+          "end": 27.36
+        }
+      ]
+    },
+    {
+      "start": 27.48,
+      "end": 28.32,
+      "text": "When you were six,",
+      "words": [
+        {
+          "word": "When",
+          "start": 27.48,
+          "end": 27.58
+        },
+        {
+          "word": "you",
+          "start": 27.58,
+          "end": 27.68
+        },
+        {
+          "word": "were",
+          "start": 27.68,
+          "end": 28.02
+        },
+        {
+          "word": "six,",
+          "start": 28.02,
+          "end": 28.22
+        }
+      ]
+    },
+    {
+      "start": 28.32,
+      "end": 29.66,
+      "text": "you thought this was a game.",
+      "words": [
+        {
+          "word": "you",
+          "start": 28.32,
+          "end": 28.44
+        },
+        {
+          "word": "thought",
+          "start": 28.44,
+          "end": 28.62
+        },
+        {
+          "word": "this",
+          "start": 28.62,
+          "end": 28.74
+        },
+        {
+          "word": "was",
+          "start": 28.74,
+          "end": 28.86
+        },
+        {
+          "word": "a",
+          "start": 28.86,
+          "end": 29.1
+        },
+        {
+          "word": "game.",
+          "start": 29.1,
+          "end": 29.58
+        }
+      ]
+    },
+    {
+      "start": 29.66,
+      "end": 30.22,
+      "text": "When you were 10,",
+      "words": [
+        {
+          "word": "When",
+          "start": 29.66,
+          "end": 29.74
+        },
+        {
+          "word": "you",
+          "start": 29.74,
+          "end": 29.84
+        },
+        {
+          "word": "were",
+          "start": 29.84,
+          "end": 30.06
+        },
+        {
+          "word": "10,",
+          "start": 30.06,
+          "end": 30.14
+        }
+      ]
+    },
+    {
+      "start": 30.22,
+      "end": 31.9,
+      "text": "you thought every family did it.",
+      "words": [
+        {
+          "word": "you",
+          "start": 30.22,
+          "end": 30.36
+        },
+        {
+          "word": "thought",
+          "start": 30.36,
+          "end": 30.58
+        },
+        {
+          "word": "every",
+          "start": 30.58,
+          "end": 30.84
+        },
+        {
+          "word": "family",
+          "start": 30.84,
+          "end": 31.08
+        },
+        {
+          "word": "did",
+          "start": 31.08,
+          "end": 31.26
+        },
+        {
+          "word": "it.",
+          "start": 31.26,
+          "end": 31.76
+        }
+      ]
+    },
+    {
+      "start": 31.9,
+      "end": 33.98,
+      "text": "At 13, you found out they don't.",
+      "words": [
+        {
+          "word": "At",
+          "start": 31.9,
+          "end": 32.26
+        },
+        {
+          "word": "13,",
+          "start": 32.26,
+          "end": 32.36
+        },
+        {
+          "word": "you",
+          "start": 32.64,
+          "end": 32.82
+        },
+        {
+          "word": "found",
+          "start": 32.82,
+          "end": 33.02
+        },
+        {
+          "word": "out",
+          "start": 33.02,
+          "end": 33.16
+        },
+        {
+          "word": "they",
+          "start": 33.16,
+          "end": 33.34
+        },
+        {
+          "word": "don't.",
+          "start": 33.34,
+          "end": 33.98
+        }
+      ]
+    },
+    {
+      "start": 34.1,
+      "end": 35.924,
+      "text": "The friends laughed for a week.",
+      "words": [
+        {
+          "word": "The",
+          "start": 34.1,
+          "end": 34.2
+        },
+        {
+          "word": "friends",
+          "start": 34.4,
+          "end": 34.8
+        },
+        {
+          "word": "laughed",
+          "start": 34.8,
+          "end": 35.1
+        },
+        {
+          "word": "for",
+          "start": 35.1,
+          "end": 35.22
+        },
+        {
+          "word": "a",
+          "start": 35.22,
+          "end": 35.56
+        },
+        {
+          "word": "week.",
+          "start": 35.56,
+          "end": 35.9
+        }
+      ]
+    },
+    {
+      "start": 36.04,
+      "end": 37.3,
+      "text": "One of them knocked on your window at",
+      "words": [
+        {
+          "word": "One",
+          "start": 36.04,
+          "end": 36.1
+        },
+        {
+          "word": "of",
+          "start": 36.1,
+          "end": 36.18
+        },
+        {
+          "word": "them",
+          "start": 36.18,
+          "end": 36.46
+        },
+        {
+          "word": "knocked",
+          "start": 36.46,
+          "end": 36.62
+        },
+        {
+          "word": "on",
+          "start": 36.62,
+          "end": 36.72
+        },
+        {
+          "word": "your",
+          "start": 36.72,
+          "end": 36.96
+        },
+        {
+          "word": "window",
+          "start": 36.96,
+          "end": 37.12
+        },
+        {
+          "word": "at",
+          "start": 37.12,
+          "end": 37.3
+        }
+      ]
+    },
+    {
+      "start": 37.3,
+      "end": 39.08,
+      "text": "night just to watch your mom pull you away",
+      "words": [
+        {
+          "word": "night",
+          "start": 37.3,
+          "end": 37.44
+        },
+        {
+          "word": "just",
+          "start": 37.44,
+          "end": 37.6
+        },
+        {
+          "word": "to",
+          "start": 37.6,
+          "end": 37.82
+        },
+        {
+          "word": "watch",
+          "start": 37.82,
+          "end": 38.04
+        },
+        {
+          "word": "your",
+          "start": 38.04,
+          "end": 38.22
+        },
+        {
+          "word": "mom",
+          "start": 38.22,
+          "end": 38.28
+        },
+        {
+          "word": "pull",
+          "start": 38.54,
+          "end": 38.7
+        },
+        {
+          "word": "you",
+          "start": 38.7,
+          "end": 38.94
+        },
+        {
+          "word": "away",
+          "start": 38.94,
+          "end": 39.08
+        }
+      ]
+    },
+    {
+      "start": 39.08,
+      "end": 39.962,
+      "text": "from the glass.",
+      "words": [
+        {
+          "word": "from",
+          "start": 39.08,
+          "end": 39.18
+        },
+        {
+          "word": "the",
+          "start": 39.18,
+          "end": 39.48
+        },
+        {
+          "word": "glass.",
+          "start": 39.48,
+          "end": 39.84
+        }
+      ]
+    },
+    {
+      "start": 40.04,
+      "end": 41.7,
+      "text": "You wanted to disappear.",
+      "words": [
+        {
+          "word": "You",
+          "start": 40.04,
+          "end": 40.24
+        },
+        {
+          "word": "wanted",
+          "start": 40.24,
+          "end": 40.4
+        },
+        {
+          "word": "to",
+          "start": 40.4,
+          "end": 40.78
+        },
+        {
+          "word": "disappear.",
+          "start": 40.78,
+          "end": 41.7
+        }
+      ]
+    },
+    {
+      "start": 41.98,
+      "end": 43.72,
+      "text": "So tonight, you are done.",
+      "words": [
+        {
+          "word": "So",
+          "start": 41.98,
+          "end": 42.24
+        },
+        {
+          "word": "tonight,",
+          "start": 42.24,
+          "end": 42.62
+        },
+        {
+          "word": "you",
+          "start": 42.76,
+          "end": 42.86
+        },
+        {
+          "word": "are",
+          "start": 42.86,
+          "end": 43.16
+        },
+        {
+          "word": "done.",
+          "start": 43.16,
+          "end": 43.72
+        }
+      ]
+    },
+    {
+      "start": 43.82,
+      "end": 45.48,
+      "text": "There is a party three streets away.",
+      "words": [
+        {
+          "word": "There",
+          "start": 43.82,
+          "end": 43.84
+        },
+        {
+          "word": "is",
+          "start": 43.94,
+          "end": 44.02
+        },
+        {
+          "word": "a",
+          "start": 44.02,
+          "end": 44.28
+        },
+        {
+          "word": "party",
+          "start": 44.28,
+          "end": 44.52
+        },
+        {
+          "word": "three",
+          "start": 44.52,
+          "end": 44.76
+        },
+        {
+          "word": "streets",
+          "start": 44.76,
+          "end": 45
+        },
+        {
+          "word": "away.",
+          "start": 45,
+          "end": 45.2
+        }
+      ]
+    },
+    {
+      "start": 45.48,
+      "end": 46.32,
+      "text": "Everyone is going.",
+      "words": [
+        {
+          "word": "Everyone",
+          "start": 45.48,
+          "end": 45.68
+        },
+        {
+          "word": "is",
+          "start": 45.68,
+          "end": 45.88
+        },
+        {
+          "word": "going.",
+          "start": 45.88,
+          "end": 46.26
+        }
+      ]
+    },
+    {
+      "start": 46.32,
+      "end": 47.78,
+      "text": "You have your shoes on and your hand on",
+      "words": [
+        {
+          "word": "You",
+          "start": 46.32,
+          "end": 46.44
+        },
+        {
+          "word": "have",
+          "start": 46.44,
+          "end": 46.56
+        },
+        {
+          "word": "your",
+          "start": 46.56,
+          "end": 46.8
+        },
+        {
+          "word": "shoes",
+          "start": 46.8,
+          "end": 47.04
+        },
+        {
+          "word": "on",
+          "start": 47.04,
+          "end": 47.2
+        },
+        {
+          "word": "and",
+          "start": 47.2,
+          "end": 47.3
+        },
+        {
+          "word": "your",
+          "start": 47.3,
+          "end": 47.56
+        },
+        {
+          "word": "hand",
+          "start": 47.56,
+          "end": 47.66
+        },
+        {
+          "word": "on",
+          "start": 47.66,
+          "end": 47.72
+        }
+      ]
+    },
+    {
+      "start": 47.78,
+      "end": 49.88,
+      "text": "the lock and the clock says 8 .58.",
+      "words": [
+        {
+          "word": "the",
+          "start": 47.78,
+          "end": 47.98
+        },
+        {
+          "word": "lock",
+          "start": 47.92,
+          "end": 48.1
+        },
+        {
+          "word": "and",
+          "start": 48.1,
+          "end": 48.18
+        },
+        {
+          "word": "the",
+          "start": 48.18,
+          "end": 48.4
+        },
+        {
+          "word": "clock",
+          "start": 48.4,
+          "end": 48.64
+        },
+        {
+          "word": "says",
+          "start": 48.64,
+          "end": 48.96
+        },
+        {
+          "word": "8",
+          "start": 48.96,
+          "end": 49.02
+        },
+        {
+          "word": ".58.",
+          "start": 49.02,
+          "end": 49.88
+        }
+      ]
+    },
+    {
+      "start": 50.52,
+      "end": 51.52,
+      "text": "If you leave now,",
+      "words": [
+        {
+          "word": "If",
+          "start": 50.52,
+          "end": 50.68
+        },
+        {
+          "word": "you",
+          "start": 50.68,
+          "end": 50.9
+        },
+        {
+          "word": "leave",
+          "start": 50.9,
+          "end": 51.26
+        },
+        {
+          "word": "now,",
+          "start": 51.26,
+          "end": 51.52
+        }
+      ]
+    },
+    {
+      "start": 51.62,
+      "end": 53.04,
+      "text": "your mom says behind you, you,",
+      "words": [
+        {
+          "word": "your",
+          "start": 51.62,
+          "end": 51.76
+        },
+        {
+          "word": "mom",
+          "start": 51.76,
+          "end": 51.94
+        },
+        {
+          "word": "says",
+          "start": 51.94,
+          "end": 52.24
+        },
+        {
+          "word": "behind",
+          "start": 52.24,
+          "end": 52.48
+        },
+        {
+          "word": "you,",
+          "start": 52.48,
+          "end": 52.94
+        },
+        {
+          "word": "you,",
+          "start": 52.5,
+          "end": 52.58
+        }
+      ]
+    },
+    {
+      "start": 53.04,
+      "end": 55.14,
+      "text": "you cannot come back in until morning.",
+      "words": [
+        {
+          "word": "you",
+          "start": 53.04,
+          "end": 53.34
+        },
+        {
+          "word": "cannot",
+          "start": 53.34,
+          "end": 53.6
+        },
+        {
+          "word": "come",
+          "start": 53.6,
+          "end": 53.78
+        },
+        {
+          "word": "back",
+          "start": 53.78,
+          "end": 53.98
+        },
+        {
+          "word": "in",
+          "start": 53.98,
+          "end": 54.22
+        },
+        {
+          "word": "until",
+          "start": 54.22,
+          "end": 54.5
+        },
+        {
+          "word": "morning.",
+          "start": 54.5,
+          "end": 54.82
+        }
+      ]
+    },
+    {
+      "start": 55.14,
+      "end": 56.14,
+      "text": "She is not angry.",
+      "words": [
+        {
+          "word": "She",
+          "start": 55.14,
+          "end": 55.28
+        },
+        {
+          "word": "is",
+          "start": 55.28,
+          "end": 55.58
+        },
+        {
+          "word": "not",
+          "start": 55.58,
+          "end": 55.98
+        },
+        {
+          "word": "angry.",
+          "start": 55.98,
+          "end": 56.14
+        }
+      ]
+    },
+    {
+      "start": 56.3,
+      "end": 57.52,
+      "text": "That is the worst part.",
+      "words": [
+        {
+          "word": "That",
+          "start": 56.3,
+          "end": 56.4
+        },
+        {
+          "word": "is",
+          "start": 56.4,
+          "end": 56.5
+        },
+        {
+          "word": "the",
+          "start": 56.5,
+          "end": 56.78
+        },
+        {
+          "word": "worst",
+          "start": 56.78,
+          "end": 57.08
+        },
+        {
+          "word": "part.",
+          "start": 57.08,
+          "end": 57.3
+        }
+      ]
+    },
+    {
+      "start": 57.52,
+      "end": 58.814,
+      "text": "Her hands are shaking.",
+      "words": [
+        {
+          "word": "Her",
+          "start": 57.52,
+          "end": 57.8
+        },
+        {
+          "word": "hands",
+          "start": 57.8,
+          "end": 57.9
+        },
+        {
+          "word": "are",
+          "start": 57.9,
+          "end": 58.26
+        },
+        {
+          "word": "shaking.",
+          "start": 58.26,
+          "end": 58.64
+        }
+      ]
+    },
+    {
+      "start": 59.38,
+      "end": 60.34,
+      "text": "You roll your eyes.",
+      "words": [
+        {
+          "word": "You",
+          "start": 59.38,
+          "end": 59.54
+        },
+        {
+          "word": "roll",
+          "start": 59.54,
+          "end": 59.7
+        },
+        {
+          "word": "your",
+          "start": 59.7,
+          "end": 59.96
+        },
+        {
+          "word": "eyes.",
+          "start": 59.96,
+          "end": 60.12
+        }
+      ]
+    },
+    {
+      "start": 60.34,
+      "end": 62.12,
+      "text": "Give me one good reason.",
+      "words": [
+        {
+          "word": "Give",
+          "start": 60.34,
+          "end": 60.5
+        },
+        {
+          "word": "me",
+          "start": 60.5,
+          "end": 60.84
+        },
+        {
+          "word": "one",
+          "start": 60.84,
+          "end": 61.14
+        },
+        {
+          "word": "good",
+          "start": 61.14,
+          "end": 61.52
+        },
+        {
+          "word": "reason.",
+          "start": 61.52,
+          "end": 62.12
+        }
+      ]
+    },
+    {
+      "start": 62.36,
+      "end": 65.12,
+      "text": "She looks at the clock, 8 .59.",
+      "words": [
+        {
+          "word": "She",
+          "start": 62.36,
+          "end": 62.54
+        },
+        {
+          "word": "looks",
+          "start": 62.54,
+          "end": 62.66
+        },
+        {
+          "word": "at",
+          "start": 62.66,
+          "end": 62.72
+        },
+        {
+          "word": "the",
+          "start": 62.72,
+          "end": 62.98
+        },
+        {
+          "word": "clock,",
+          "start": 62.98,
+          "end": 63.5
+        },
+        {
+          "word": "8",
+          "start": 63.88,
+          "end": 63.9
+        },
+        {
+          "word": ".59.",
+          "start": 63.9,
+          "end": 65.12
+        }
+      ]
+    },
+    {
+      "start": 65.5,
+      "end": 66.54,
+      "text": "She opens her mouth,",
+      "words": [
+        {
+          "word": "She",
+          "start": 65.5,
+          "end": 65.72
+        },
+        {
+          "word": "opens",
+          "start": 65.72,
+          "end": 65.86
+        },
+        {
+          "word": "her",
+          "start": 65.86,
+          "end": 66.04
+        },
+        {
+          "word": "mouth,",
+          "start": 66.04,
+          "end": 66.28
+        }
+      ]
+    },
+    {
+      "start": 66.54,
+      "end": 68.8,
+      "text": "closes it again and says, I can't.",
+      "words": [
+        {
+          "word": "closes",
+          "start": 66.54,
+          "end": 66.72
+        },
+        {
+          "word": "it",
+          "start": 66.72,
+          "end": 66.94
+        },
+        {
+          "word": "again",
+          "start": 66.94,
+          "end": 67.1
+        },
+        {
+          "word": "and",
+          "start": 67.1,
+          "end": 67.28
+        },
+        {
+          "word": "says,",
+          "start": 67.28,
+          "end": 67.88
+        },
+        {
+          "word": "I",
+          "start": 68.02,
+          "end": 68.22
+        },
+        {
+          "word": "can't.",
+          "start": 68.22,
+          "end": 68.8
+        }
+      ]
+    },
+    {
+      "start": 68.96,
+      "end": 69.84,
+      "text": "If you know about it,",
+      "words": [
+        {
+          "word": "If",
+          "start": 68.96,
+          "end": 69.14
+        },
+        {
+          "word": "you",
+          "start": 69.14,
+          "end": 69.3
+        },
+        {
+          "word": "know",
+          "start": 69.3,
+          "end": 69.48
+        },
+        {
+          "word": "about",
+          "start": 69.48,
+          "end": 69.64
+        },
+        {
+          "word": "it,",
+          "start": 69.64,
+          "end": 69.7
+        }
+      ]
+    },
+    {
+      "start": 69.84,
+      "end": 72.26,
+      "text": "it knows about you. You laugh.",
+      "words": [
+        {
+          "word": "it",
+          "start": 69.84,
+          "end": 70.04
+        },
+        {
+          "word": "knows",
+          "start": 70.04,
+          "end": 70.24
+        },
+        {
+          "word": "about",
+          "start": 70.24,
+          "end": 70.54
+        },
+        {
+          "word": "you.",
+          "start": 70.54,
+          "end": 71.4
+        },
+        {
+          "word": "You",
+          "start": 71.74,
+          "end": 72
+        },
+        {
+          "word": "laugh.",
+          "start": 72,
+          "end": 72.26
+        }
+      ]
+    },
+    {
+      "start": 72.5,
+      "end": 74.92,
+      "text": "It is such a ridiculous thing to say.",
+      "words": [
+        {
+          "word": "It",
+          "start": 72.5,
+          "end": 72.58
+        },
+        {
+          "word": "is",
+          "start": 72.58,
+          "end": 72.8
+        },
+        {
+          "word": "such",
+          "start": 72.8,
+          "end": 72.86
+        },
+        {
+          "word": "a",
+          "start": 72.86,
+          "end": 73.24
+        },
+        {
+          "word": "ridiculous",
+          "start": 73.24,
+          "end": 73.6
+        },
+        {
+          "word": "thing",
+          "start": 73.6,
+          "end": 73.72
+        },
+        {
+          "word": "to",
+          "start": 73.72,
+          "end": 73.96
+        },
+        {
+          "word": "say.",
+          "start": 73.96,
+          "end": 74.92
+        }
+      ]
+    },
+    {
+      "start": 75.06,
+      "end": 76.94,
+      "text": "you are still laughing when the clock",
+      "words": [
+        {
+          "word": "you",
+          "start": 75.06,
+          "end": 75.16
+        },
+        {
+          "word": "are",
+          "start": 75.16,
+          "end": 75.5
+        },
+        {
+          "word": "still",
+          "start": 75.5,
+          "end": 75.9
+        },
+        {
+          "word": "laughing",
+          "start": 75.9,
+          "end": 76.24
+        },
+        {
+          "word": "when",
+          "start": 76.24,
+          "end": 76.34
+        },
+        {
+          "word": "the",
+          "start": 76.34,
+          "end": 76.6
+        },
+        {
+          "word": "clock",
+          "start": 76.6,
+          "end": 76.94
+        }
+      ]
+    },
+    {
+      "start": 76.94,
+      "end": 80.12,
+      "text": "turns to nine and someone knocks.",
+      "words": [
+        {
+          "word": "turns",
+          "start": 76.94,
+          "end": 77.12
+        },
+        {
+          "word": "to",
+          "start": 77.12,
+          "end": 77.44
+        },
+        {
+          "word": "nine",
+          "start": 77.44,
+          "end": 78.42
+        },
+        {
+          "word": "and",
+          "start": 78.42,
+          "end": 78.78
+        },
+        {
+          "word": "someone",
+          "start": 78.78,
+          "end": 79.16
+        },
+        {
+          "word": "knocks.",
+          "start": 79.16,
+          "end": 80.12
+        }
+      ]
+    },
+    {
+      "start": 80.38,
+      "end": 82.22,
+      "text": "Three slow knocks.",
+      "words": [
+        {
+          "word": "Three",
+          "start": 80.38,
+          "end": 81.1
+        },
+        {
+          "word": "slow",
+          "start": 81.1,
+          "end": 81.66
+        },
+        {
+          "word": "knocks.",
+          "start": 81.66,
+          "end": 82.22
+        }
+      ]
+    },
+    {
+      "start": 82.54,
+      "end": 84.011,
+      "text": "Your mom stops breathing.",
+      "words": [
+        {
+          "word": "Your",
+          "start": 82.54,
+          "end": 82.72
+        },
+        {
+          "word": "mom",
+          "start": 82.72,
+          "end": 82.96
+        },
+        {
+          "word": "stops",
+          "start": 82.96,
+          "end": 83.34
+        },
+        {
+          "word": "breathing.",
+          "start": 83.34,
+          "end": 83.54
+        }
+      ]
+    },
+    {
+      "start": 84.22,
+      "end": 85.78,
+      "text": "Then a voice comes through the door,",
+      "words": [
+        {
+          "word": "Then",
+          "start": 84.22,
+          "end": 84.32
+        },
+        {
+          "word": "a",
+          "start": 84.32,
+          "end": 84.56
+        },
+        {
+          "word": "voice",
+          "start": 84.56,
+          "end": 84.8
+        },
+        {
+          "word": "comes",
+          "start": 84.8,
+          "end": 85.02
+        },
+        {
+          "word": "through",
+          "start": 85.02,
+          "end": 85.12
+        },
+        {
+          "word": "the",
+          "start": 85.12,
+          "end": 85.34
+        },
+        {
+          "word": "door,",
+          "start": 85.34,
+          "end": 85.58
+        }
+      ]
+    },
+    {
+      "start": 85.78,
+      "end": 87.898,
+      "text": "warm and cheerful and very familiar.",
+      "words": [
+        {
+          "word": "warm",
+          "start": 85.78,
+          "end": 85.92
+        },
+        {
+          "word": "and",
+          "start": 85.92,
+          "end": 86.1
+        },
+        {
+          "word": "cheerful",
+          "start": 86.1,
+          "end": 86.36
+        },
+        {
+          "word": "and",
+          "start": 86.36,
+          "end": 86.82
+        },
+        {
+          "word": "very",
+          "start": 86.82,
+          "end": 87.12
+        },
+        {
+          "word": "familiar.",
+          "start": 87.12,
+          "end": 87.48
+        }
+      ]
+    },
+    {
+      "start": 88.1,
+      "end": 88.74,
+      "text": "Hey, it's me.",
+      "words": [
+        {
+          "word": "Hey,",
+          "start": 88.1,
+          "end": 88.26
+        },
+        {
+          "word": "it's",
+          "start": 88.4,
+          "end": 88.48
+        },
+        {
+          "word": "me.",
+          "start": 88.54,
+          "end": 88.66
+        }
+      ]
+    },
+    {
+      "start": 88.74,
+      "end": 89.48,
+      "text": "I forgot my key.",
+      "words": [
+        {
+          "word": "I",
+          "start": 88.74,
+          "end": 88.9
+        },
+        {
+          "word": "forgot",
+          "start": 88.9,
+          "end": 89.06
+        },
+        {
+          "word": "my",
+          "start": 89.06,
+          "end": 89.24
+        },
+        {
+          "word": "key.",
+          "start": 89.24,
+          "end": 89.4
+        }
+      ]
+    },
+    {
+      "start": 89.48,
+      "end": 90.3,
+      "text": "Open up.",
+      "words": [
+        {
+          "word": "Open",
+          "start": 89.48,
+          "end": 89.66
+        },
+        {
+          "word": "up.",
+          "start": 89.66,
+          "end": 90.3
+        }
+      ]
+    },
+    {
+      "start": 90.8,
+      "end": 92.1,
+      "text": "It is your best friend.",
+      "words": [
+        {
+          "word": "It",
+          "start": 90.8,
+          "end": 90.88
+        },
+        {
+          "word": "is",
+          "start": 90.88,
+          "end": 90.96
+        },
+        {
+          "word": "your",
+          "start": 90.96,
+          "end": 91.1
+        },
+        {
+          "word": "best",
+          "start": 91.1,
+          "end": 91.36
+        },
+        {
+          "word": "friend.",
+          "start": 91.36,
+          "end": 92
+        }
+      ]
+    },
+    {
+      "start": 92.1,
+      "end": 93.08,
+      "text": "You reach for the lock.",
+      "words": [
+        {
+          "word": "You",
+          "start": 92.1,
+          "end": 92.36
+        },
+        {
+          "word": "reach",
+          "start": 92.36,
+          "end": 92.54
+        },
+        {
+          "word": "for",
+          "start": 92.54,
+          "end": 92.62
+        },
+        {
+          "word": "the",
+          "start": 92.62,
+          "end": 92.8
+        },
+        {
+          "word": "lock.",
+          "start": 92.8,
+          "end": 93.02
+        }
+      ]
+    },
+    {
+      "start": 93.08,
+      "end": 94.46,
+      "text": "Your mom catches your wrist",
+      "words": [
+        {
+          "word": "Your",
+          "start": 93.08,
+          "end": 93.3
+        },
+        {
+          "word": "mom",
+          "start": 93.3,
+          "end": 93.76
+        },
+        {
+          "word": "catches",
+          "start": 93.76,
+          "end": 93.96
+        },
+        {
+          "word": "your",
+          "start": 93.96,
+          "end": 94.2
+        },
+        {
+          "word": "wrist",
+          "start": 94.2,
+          "end": 94.46
+        }
+      ]
+    },
+    {
+      "start": 94.46,
+      "end": 95.754,
+      "text": "so hard that it hurts.",
+      "words": [
+        {
+          "word": "so",
+          "start": 94.46,
+          "end": 94.76
+        },
+        {
+          "word": "hard",
+          "start": 94.76,
+          "end": 94.86
+        },
+        {
+          "word": "that",
+          "start": 94.86,
+          "end": 94.96
+        },
+        {
+          "word": "it",
+          "start": 94.96,
+          "end": 95.18
+        },
+        {
+          "word": "hurts.",
+          "start": 95.18,
+          "end": 95.48
+        }
+      ]
+    },
+    {
+      "start": 95.82,
+      "end": 97.8,
+      "text": "And she whispers four words.",
+      "words": [
+        {
+          "word": "And",
+          "start": 95.82,
+          "end": 95.92
+        },
+        {
+          "word": "she",
+          "start": 95.92,
+          "end": 96.06
+        },
+        {
+          "word": "whispers",
+          "start": 96.06,
+          "end": 96.52
+        },
+        {
+          "word": "four",
+          "start": 96.52,
+          "end": 96.88
+        },
+        {
+          "word": "words.",
+          "start": 96.88,
+          "end": 97.8
+        }
+      ]
+    },
+    {
+      "start": 97.92,
+      "end": 99.62,
+      "text": "Look under the door.",
+      "words": [
+        {
+          "word": "Look",
+          "start": 97.92,
+          "end": 98.18
+        },
+        {
+          "word": "under",
+          "start": 98.18,
+          "end": 98.34
+        },
+        {
+          "word": "the",
+          "start": 98.34,
+          "end": 98.56
+        },
+        {
+          "word": "door.",
+          "start": 98.56,
+          "end": 99.62
+        }
+      ]
+    },
+    {
+      "start": 99.74,
+      "end": 100.96,
+      "text": "The porch light is on.",
+      "words": [
+        {
+          "word": "The",
+          "start": 99.74,
+          "end": 99.92
+        },
+        {
+          "word": "porch",
+          "start": 99.92,
+          "end": 100.1
+        },
+        {
+          "word": "light",
+          "start": 100.1,
+          "end": 100.22
+        },
+        {
+          "word": "is",
+          "start": 100.22,
+          "end": 100.38
+        },
+        {
+          "word": "on.",
+          "start": 100.38,
+          "end": 100.92
+        }
+      ]
+    },
+    {
+      "start": 100.96,
+      "end": 101.82,
+      "text": "You can see the thin,",
+      "words": [
+        {
+          "word": "You",
+          "start": 100.96,
+          "end": 101.1
+        },
+        {
+          "word": "can",
+          "start": 101.1,
+          "end": 101.22
+        },
+        {
+          "word": "see",
+          "start": 101.22,
+          "end": 101.34
+        },
+        {
+          "word": "the",
+          "start": 101.34,
+          "end": 101.6
+        },
+        {
+          "word": "thin,",
+          "start": 101.6,
+          "end": 101.62
+        }
+      ]
+    },
+    {
+      "start": 101.82,
+      "end": 103.38,
+      "text": "bright line under the door.",
+      "words": [
+        {
+          "word": "bright",
+          "start": 101.82,
+          "end": 102.1
+        },
+        {
+          "word": "line",
+          "start": 102.1,
+          "end": 102.32
+        },
+        {
+          "word": "under",
+          "start": 102.32,
+          "end": 102.46
+        },
+        {
+          "word": "the",
+          "start": 102.46,
+          "end": 102.7
+        },
+        {
+          "word": "door.",
+          "start": 102.68,
+          "end": 103.22
+        }
+      ]
+    },
+    {
+      "start": 103.38,
+      "end": 105.34,
+      "text": "Someone is standing right there talking,",
+      "words": [
+        {
+          "word": "Someone",
+          "start": 103.38,
+          "end": 103.54
+        },
+        {
+          "word": "is",
+          "start": 103.54,
+          "end": 103.82
+        },
+        {
+          "word": "standing",
+          "start": 103.82,
+          "end": 104.18
+        },
+        {
+          "word": "right",
+          "start": 104.18,
+          "end": 104.42
+        },
+        {
+          "word": "there",
+          "start": 104.42,
+          "end": 104.44
+        },
+        {
+          "word": "talking,",
+          "start": 104.8,
+          "end": 105.1
+        }
+      ]
+    },
+    {
+      "start": 105.34,
+      "end": 106.987,
+      "text": "laughing, calling your name.",
+      "words": [
+        {
+          "word": "laughing,",
+          "start": 105.34,
+          "end": 105.44
+        },
+        {
+          "word": "calling",
+          "start": 105.7,
+          "end": 105.88
+        },
+        {
+          "word": "your",
+          "start": 105.88,
+          "end": 106.1
+        },
+        {
+          "word": "name.",
+          "start": 106.1,
+          "end": 106.72
+        }
+      ]
+    },
+    {
+      "start": 107.04,
+      "end": 108.26,
+      "text": "And the line of light",
+      "words": [
+        {
+          "word": "And",
+          "start": 107.04,
+          "end": 107.14
+        },
+        {
+          "word": "the",
+          "start": 107.14,
+          "end": 107.32
+        },
+        {
+          "word": "line",
+          "start": 107.32,
+          "end": 107.46
+        },
+        {
+          "word": "of",
+          "start": 107.46,
+          "end": 107.68
+        },
+        {
+          "word": "light",
+          "start": 107.68,
+          "end": 108.26
+        }
+      ]
+    },
+    {
+      "start": 108.26,
+      "end": 109.96,
+      "text": "is not broken at all.",
+      "words": [
+        {
+          "word": "is",
+          "start": 108.26,
+          "end": 108.56
+        },
+        {
+          "word": "not",
+          "start": 108.56,
+          "end": 108.96
+        },
+        {
+          "word": "broken",
+          "start": 108.96,
+          "end": 109.4
+        },
+        {
+          "word": "at",
+          "start": 109.4,
+          "end": 109.8
+        },
+        {
+          "word": "all.",
+          "start": 109.8,
+          "end": 109.96
+        }
+      ]
+    }
+  ]
+}
